@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-3d-courage-theme-directory"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Emacs 3D courage theme directory — SigmaOS component"
+description = "Emacs 3D courage theme directory"
 upstream = []
 
 [contract]
