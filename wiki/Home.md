@@ -1,10 +1,10 @@
 # SigmaOS-emacs-3d-courage-theme-directory
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D courage theme directory
 
 ## Overview
 
-`SigmaOS-emacs-3d-courage-theme-directory` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-emacs-3d-courage-theme-directory` — Emacs 3D courage theme directory. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
