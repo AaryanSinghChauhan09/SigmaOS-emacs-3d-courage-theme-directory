@@ -4,7 +4,7 @@ Emacs 3D courage theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-courage-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
