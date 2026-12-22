@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-courage-theme-directory
 
-- **Description:** Emacs 3D courage theme directory
+- **Description:** Emacs 3D courage theme directory — asset-registry scaffold; theme content implementation pending
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present
